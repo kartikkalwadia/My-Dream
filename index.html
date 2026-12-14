@@ -1,58 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#170f27">
-<title>A little chaos for Radha 💗</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff0f6">
+<title>A tiny mood reset for Radha 🌷</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
-:root{--pink:#ff78b9;--lilac:#c3a5ff;--ink:#fff8ff;--muted:#c8bad6}*{box-sizing:border-box}
-body{margin:0;min-height:100vh;padding:24px 15px 45px;display:grid;place-items:center;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 10% 5%,#553566 0,transparent 38%),radial-gradient(ellipse at 90% 90%,#552849 0,transparent 38%),#170f27}
-.wrap{width:min(760px,100%)}.eyebrow{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#f7c5e1;font-weight:800}.screen{background:linear-gradient(145deg,#2c2041ed,#21172fed);border:1px solid #ffffff20;border-radius:28px;padding:clamp(18px,4vw,30px);box-shadow:0 25px 80px #09051088;text-align:center}
-h1{font:700 clamp(32px,7vw,54px)/1.04 'Space Grotesk';letter-spacing:-2px;margin:12px 0}h1 span{color:var(--pink)}p{color:var(--muted);line-height:1.65}
-.btn{border:0;border-radius:15px;padding:14px 20px;font:800 14px 'DM Sans';cursor:pointer;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.primary{background:linear-gradient(100deg,#ff78b9,#c5a1ff);color:#29172f;box-shadow:0 8px 24px #ff78b944}.soft{background:#ffffff12;color:white;border:1px solid #ffffff2b}
-#welcome{display:grid;place-items:center;min-height:490px}.letter{max-width:500px;margin:12px auto 24px;background:#ffffff0b;border:1px solid #ffffff19;border-radius:20px;padding:18px;color:#f8eaf6;line-height:1.8}.heart{font-size:54px;animation:float 2s ease-in-out infinite}@keyframes float{50%{transform:translateY(-9px) rotate(6deg)}}
-#game{display:none}.scoreline{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#f6d5e9;font-weight:800;font-size:13px;margin:3px 2px 14px}.scoreline b{font:700 22px 'Space Grotesk';color:var(--pink)}
-.arena{position:relative;min-height:360px;border-radius:23px;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#674977,#392849 68%,#2a1d38);border:1px solid #ffffff24;touch-action:manipulation;cursor:pointer;isolation:isolate}
-.arena:before{content:'✦  ✧       ✦';position:absolute;top:18px;left:20px;color:#ffffff66;font-size:20px}.arena:after{content:'✧       ✦  ✧';position:absolute;bottom:18px;right:20px;color:#ffffff66;font-size:20px}
-.portrait{width:min(270px,68vw);height:270px;position:relative;z-index:2;display:grid;place-items:center;transition:filter .15s,transform .18s;transform-origin:center;border:5px solid #fff;border-radius:48% 48% 44% 44%;background:linear-gradient(145deg,#ffe1f0,#b89bda);box-shadow:0 18px 45px #10091c99;overflow:visible}
-.portrait img{width:100%;height:100%;object-fit:contain;border-radius:inherit;display:block;filter:drop-shadow(0 5px 5px #1a102044)}
-.sticker{position:absolute;z-index:4;font-size:58px;opacity:0;pointer-events:none;filter:drop-shadow(0 5px 5px #10091c88)}.sticker.left{left:2%;top:25%}.sticker.right{right:2%;top:24%}.comic{position:absolute;z-index:6;top:12%;left:50%;transform:translateX(-50%) scale(.5) rotate(-8deg);font:900 clamp(26px,6vw,42px) 'Space Grotesk';color:white;text-shadow:0 4px 0 #d64c96,0 9px 22px #08040eaa;opacity:0;white-space:nowrap;pointer-events:none}
-.hand{position:absolute;z-index:7;right:8%;bottom:10%;font-size:75px;opacity:0;pointer-events:none}.arena.hit .hand{animation:smack .52s ease-out}@keyframes smack{0%{opacity:0;transform:translate(70px,60px) rotate(-40deg)}40%{opacity:1;transform:translate(-60px,-75px) rotate(8deg) scale(1.2)}100%{opacity:0;transform:translate(-110px,-95px) rotate(28deg)}}
-.arena.hit .comic{animation:comic .7s ease-out}@keyframes comic{0%{opacity:0;transform:translateX(-50%) scale(.3) rotate(-15deg)}25%{opacity:1;transform:translateX(-50%) scale(1.15) rotate(7deg)}100%{opacity:0;transform:translateX(-50%) translateY(-35px) scale(1)}}
-.portrait.fx0{animation:wobble .65s}.portrait.fx1{animation:spin .7s}.portrait.fx2{animation:squish .65s}.portrait.fx3{animation:shake .55s}.portrait.fx4{animation:tilt .7s}.portrait.fx5{animation:bounce .65s}
-@keyframes wobble{0%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-13deg) scale(1.08,.94)}55%{transform:rotate(12deg) scale(.94,1.08)}}@keyframes spin{0%{transform:rotate(0) scale(1)}50%{transform:rotate(18deg) scale(.8)}100%{transform:rotate(-12deg) scale(1)}}@keyframes squish{0%,100%{transform:scale(1)}35%{transform:scale(1.18,.72)}70%{transform:scale(.78,1.16)}}@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-18px) rotate(-7deg)}45%{transform:translateX(18px) rotate(7deg)}70%{transform:translateX(-9px)}}@keyframes tilt{0%,100%{transform:rotate(0)}30%{transform:rotate(25deg) scale(1.05)}70%{transform:rotate(-22deg) scale(.95)}}@keyframes bounce{0%,100%{transform:translateY(0)}35%{transform:translateY(-38px) scale(1.05,.9)}70%{transform:translateY(0) scale(.95,1.05)}}
-.caption{font:700 17px 'Space Grotesk';color:#ffe2f2;min-height:55px;display:grid;place-items:center;padding:13px 4px 3px}.controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:10px}.tip{font-size:11px;color:#b7a9c7;margin-top:12px}
-#ending{display:none;margin-top:17px;padding:22px;border-radius:20px;background:linear-gradient(135deg,#fff0f7,#eee5ff);color:#392443;animation:appear .7s ease}#ending p{color:#51405b;font-size:14px}#ending h2{font:700 26px 'Space Grotesk';margin:0 0 8px;color:#7d376d}@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-footer{text-align:center;color:#9586a8;font-size:11px;margin-top:16px}
-@media(max-width:480px){.arena{min-height:330px}.portrait{width:230px;height:245px}.screen{padding:17px}.scoreline{justify-content:center}}
-</style></head>
-<body><main class="wrap">
-<section class="screen" id="welcome"><div class="heart">💌</div><div class="eyebrow">A tiny surprise for Radha</div><h1>Hey, <span>Radha!</span></h1><div class="letter">I made a little something for you. 🤭<br>There is one very innocent boy here who thinks he can escape your mischief…<br><b>Ready to prove him wrong?</b> 😂💗</div><button class="btn primary" id="start">Open your surprise ✨</button><p style="font-size:11px;margin-top:18px">Warning: contains 100% nonsense and one overconfident friend.</p></section>
-<section class="screen" id="game"><div class="eyebrow">Friendship mischief mode</div><h1>RADHA <span>VS</span> KARTIK</h1><p style="margin:0 0 16px">Tap Kartik's photo and watch the comedy unfold 😂</p>
-<div class="scoreline"><span>COMEDY METER <b id="score">0</b></span><span>Surprise unlocks at 6 taps 🎁</span></div>
-<div class="arena" id="arena" role="button" tabindex="0" aria-label="Tap Kartik's photo for a funny effect">
-<div class="portrait" id="portrait"><img src="photos/kartik-new-transparent.png" alt="Kartik smiling"></div>
-<div class="sticker left" id="stickerL">⭐</div><div class="sticker right" id="stickerR">💫</div><div class="comic" id="comic">BONK!</div><div class="hand" id="hand">🖐️</div>
-</div><div class="caption" id="caption">Look at this innocent smile… he has no idea. 😇</div>
-<div class="controls"><button class="btn primary" id="tapBtn">😂 TAP TO BONK!</button><button class="btn soft" id="soundBtn">🔊 Sound ON</button><button class="btn soft" id="resetBtn">↻ Again</button></div><div class="tip">Every tap changes his expression, adds a comic effect and plays a silly sound. Turn sound off anytime.</div>
-<div id="ending"><h2>Okay, jokes aside… 💗</h2><p>Radha, sorry agar kabhi meri kisi baat se bura laga ho. I'm saying this as a friend — apna dhyaan rakhna. I hope your period pain gets better soon. Take proper rest and don't stress too much.</p><p>Ab jaldi theek ho jao… phir milkar badminton khelenge! 😄</p><p><b>— Your friend, Kartik</b></p></div>
-</section><footer>Made with friendship, laughter & zero real slaps. ✨</footer></main>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--pink:#f28bb8;--rose:#d85d91;--ink:#503747;--muted:#896f7e;--cream:#fffaf7;--lav:#eee8ff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:24px 15px 40px;font-family:'DM Sans',sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 8%,#ffe0ed 0,transparent 30%),radial-gradient(circle at 90% 90%,#e8e0ff 0,transparent 34%),#fff8f7;overflow-x:hidden}
+.wrap{width:min(760px,100%);margin:auto}
+.top{text-align:center;padding:12px 0 20px}.tag{display:inline-block;padding:8px 13px;border-radius:30px;background:#ffffffb8;border:1px solid #f3d7e4;color:#a64e77;font-size:11px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase}
+h1{font:800 clamp(38px,8vw,66px)/1.02 'Playfair Display',serif;letter-spacing:-1.8px;margin:18px 0 10px;color:#74465e}h1 span{color:var(--rose)}
+.sub{color:var(--muted);font-size:15px;line-height:1.7;max-width:500px;margin:0 auto}
+.card{background:#ffffffd9;border:1px solid #f2dce6;border-radius:28px;padding:clamp(20px,5vw,34px);box-shadow:0 18px 55px #9d6b8420;text-align:center;backdrop-filter:blur(10px)}
+.flower{font-size:52px;display:inline-block;animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-8px) rotate(7deg)}}
+.note{margin:18px auto 0;max-width:560px;text-align:left;background:linear-gradient(135deg,#fff5f8,#fbf7ff);border:1px solid #f4dce8;border-radius:20px;padding:20px;color:#674c5b;line-height:1.85;font-size:15px}
+.note p{margin:0 0 12px}.note p:last-child{margin:0}
+.btn{border:0;border-radius:16px;padding:14px 20px;font:800 14px 'DM Sans';cursor:pointer;transition:.2s;min-height:48px}.btn:hover{transform:translateY(-2px)}.primary{color:white;background:linear-gradient(110deg,#ef8eb8,#c69be9);box-shadow:0 9px 22px #d878a444}.soft{background:#fff;color:#86536d;border:1px solid #efd6e2}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+#reply{display:none;margin-top:18px;padding:18px;border-radius:18px;background:#fff2f7;color:#79516a;line-height:1.7;animation:pop .35s ease}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.mood{margin-top:20px;color:#967687;font-size:12px}.mood strong{color:#b45e84}
+.soundwave{display:flex;align-items:center;justify-content:center;gap:4px;height:28px;margin:12px 0}.soundwave i{width:4px;border-radius:5px;background:#e89abb;animation:wave .8s ease-in-out infinite alternate}.soundwave i:nth-child(1),.soundwave i:nth-child(7){height:8px}.soundwave i:nth-child(2),.soundwave i:nth-child(6){height:15px;animation-delay:.1s}.soundwave i:nth-child(3),.soundwave i:nth-child(5){height:21px;animation-delay:.2s}.soundwave i:nth-child(4){height:27px;animation-delay:.3s}@keyframes wave{to{transform:scaleY(.45);opacity:.6}}
+footer{text-align:center;color:#b49baa;font-size:11px;margin-top:18px}
+.petal{position:fixed;top:-25px;pointer-events:none;opacity:.6;animation:fall linear infinite;font-size:18px}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media(max-width:480px){body{padding:15px 12px 30px}.card{padding:21px 16px}.note{padding:16px;font-size:14px}}
+</style>
+</head>
+<body>
+<div class="petal" style="left:8%;animation-duration:13s">🌸</div><div class="petal" style="left:27%;animation-duration:17s;animation-delay:3s">♡</div><div class="petal" style="left:76%;animation-duration:15s;animation-delay:1s">🌷</div><div class="petal" style="left:92%;animation-duration:19s;animation-delay:5s">✿</div>
+<main class="wrap">
+<header class="top"><div class="tag">a little note, no pressure 🌷</div><h1>Hey, <span>Radha.</span></h1><p class="sub">A tiny corner of the internet made to bring a little softness to your day.</p></header>
+<section class="card">
+<div class="flower">🌸</div>
+<div class="soundwave" aria-label="voice note vibes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="tag">official voice-note replay department</div>
+<h2 style="font:700 25px 'Playfair Display';margin:17px 0 4px;color:#81536b">The legendary “NO NO NO NO” 😭</h2>
+<p style="color:#987e8d;font-size:13px;margin:0">That voice note had more speed than my brain could process.</p>
+<div class="note">
+<p>Okay Radha, jokes apart… I'm sorry if anything I said or did upset you. I didn't mean to make you uncomfortable.</p>
+<p>I heard your voice notes — the rapid-fire “NO NO NO” is officially unforgettable. 😭 But I'll take the hint and won't keep annoying you.</p>
+<p>Take your time, relax, and please take care of yourself. No need to reply right away. I just wanted to make you smile a little.</p>
+<p style="text-align:right;font-weight:800;color:#b65e86">— Kartik, your friend 🤍</p>
+</div>
+<div class="actions">
+<button class="btn primary" id="smile">A tiny smile? 🌷</button>
+<button class="btn soft" id="chai">Send virtual chai ☕</button>
+</div>
+<div id="reply" role="status"></div>
+<div class="mood">Current mission: <strong>less chaos, more peace.</strong></div>
+</section>
+<footer>Made with care, friendship & a little bit of silly coding. ✨</footer>
+</main>
 <script>
-const $=id=>document.getElementById(id);let taps=0,muted=false,started=false,audio=null;
-const moments=[
-{word:'PAKKAAS! 💥',line:'Arre! Smile ko kya kar diya?! 😭',l:'💥',r:'⭐',fx:0,tone:180},
-{word:'BOING! 🌀',line:'Kartik.exe is buffering… please wait. 💻',l:'🌀',r:'💫',fx:1,tone:320},
-{word:'SQUISH! 🍡',line:'Face ka size nahi, confidence bada hai! 😂',l:'🍡',r:'🤣',fx:2,tone:240},
-{word:'DHISHOOM! 💫',line:'Breaking news: innocent boy caught smiling. 📰',l:'💢',r:'😵',fx:3,tone:140},
-{word:'OOPSIE! 🤪',line:'Ab toh selfie camera bhi darr gaya! 📸',l:'🤡',r:'✨',fx:4,tone:420},
-{word:'BOUNCE! 🏀',line:'Kartik has left the chat… temporarily. 🫠',l:'🏀',r:'💥',fx:5,tone:280},
-{word:'BONK! 🪄',line:'Friendship level: full cartoon mode! 😂',l:'⭐',r:'💗',fx:0,tone:200},
-{word:'AYYO! 😭',line:'Mummy! My hairstyle has resigned! 💇',l:'😭',r:'💨',fx:3,tone:360}
-];
-function playTone(freq){if(muted)return;try{audio=audio||new(window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume();const osc=audio.createOscillator(),gain=audio.createGain();osc.type='sine';osc.frequency.setValueAtTime(freq,audio.currentTime);osc.frequency.exponentialRampToValueAtTime(Math.max(70,freq*.42),audio.currentTime+.19);gain.gain.setValueAtTime(.0001,audio.currentTime);gain.gain.exponentialRampToValueAtTime(.18,audio.currentTime+.018);gain.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.24);osc.connect(gain);gain.connect(audio.destination);osc.start();osc.stop(audio.currentTime+.25)}catch(e){}}
-function startGame(){if(started)return;started=true;$('welcome').style.display='none';$('game').style.display='block';}
-function bonk(){if(!started||taps>=6)return;taps++;$('score').textContent=taps;const m=moments[(taps-1)%moments.length],p=$('portrait'),a=$('arena');p.className='portrait';void p.offsetWidth;p.classList.add('fx'+m.fx);a.classList.remove('hit');void a.offsetWidth;a.classList.add('hit');$('comic').textContent=m.word;$('caption').textContent=m.line;$('stickerL').textContent=m.l;$('stickerR').textContent=m.r;$('stickerL').animate([{opacity:0,transform:'scale(.3) rotate(-30deg)'},{opacity:1,transform:'scale(1.2) rotate(12deg)'},{opacity:0,transform:'scale(.7) rotate(35deg)'}],{duration:650});$('stickerR').animate([{opacity:0,transform:'scale(.3)'},{opacity:1,transform:'scale(1.2)'},{opacity:0,transform:'scale(.7)'}],{duration:700});playTone(m.tone);if(taps===6){$('caption').textContent='RADHA WINS! Kartik has officially surrendered. 🏳️😂';setTimeout(()=>$('ending').style.display='block',850);$('tapBtn').disabled=true;$('tapBtn').textContent='🏆 RADHA WINS!';}}
-$('start').addEventListener('click',startGame);$('tapBtn').addEventListener('click',bonk);$('arena').addEventListener('click',bonk);$('arena').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();bonk()}});
-$('soundBtn').addEventListener('click',()=>{muted=!muted;$('soundBtn').textContent=muted?'🔇 Sound OFF':'🔊 Sound ON'});
-$('resetBtn').addEventListener('click',()=>{taps=0;$('score').textContent='0';$('ending').style.display='none';$('tapBtn').disabled=false;$('tapBtn').textContent='😂 TAP TO BONK!';$('caption').textContent='Look at this innocent smile… he has no idea. 😇';$('portrait').className='portrait';$('comic').textContent='BONK!';});
-</script></body></html>
+const reply=document.getElementById('reply');
+document.getElementById('smile').addEventListener('click',()=>{reply.style.display='block';reply.textContent='No pressure to smile instantly. Just sending one tiny 🌷 your way. Hope your day gets a little lighter.';});
+document.getElementById('chai').addEventListener('click',()=>{reply.style.display='block';reply.textContent='☕ One virtual chai, extra comfort, zero lectures. Take it easy, Radha!';});
+</script>
+</body>
+</html>
