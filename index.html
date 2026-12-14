@@ -1,60 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#17132d"><title>Radha's Moonlight Café 🌙</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#201735">
+<title>Radha's Moonlight Cafe</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
-:root{--night:#17132d;--pink:#ffafd0;--lav:#cbb8ff;--gold:#ffe1a6;--cream:#fff7ef;--muted:#c9bfdc}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px 14px 36px;color:var(--cream);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 15% 0%,#49345f 0,transparent 36%),radial-gradient(ellipse at 90% 80%,#3e2a56 0,transparent 35%),var(--night)}
-.wrap{width:min(760px,100%);margin:auto}.top{text-align:center;padding:10px 0 20px}.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--pink);font-weight:800}
-h1{font:700 clamp(37px,8vw,60px)/1 'Playfair Display',serif;margin:12px 0 8px;letter-spacing:-1px}h1 span{color:var(--pink)}.subtitle{color:var(--muted);font-size:14px;line-height:1.6;margin:0 auto;max-width:500px}
-.panel{border:1px solid #ffffff20;background:linear-gradient(145deg,#2b2448ed,#211b39f2);border-radius:27px;padding:clamp(17px,4vw,28px);box-shadow:0 24px 70px #09071380}
-#intro{text-align:center;padding:30px 22px}.moon{font-size:68px;filter:drop-shadow(0 0 22px #ffb9dc88);animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-9px) rotate(5deg)}}
-.intro-copy{max-width:490px;margin:14px auto 22px;color:#e3d9ee;line-height:1.8;font-size:14px}
-.btn{border:0;border-radius:15px;padding:13px 19px;font:800 13px 'DM Sans';cursor:pointer;transition:.18s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.primary{background:linear-gradient(110deg,#ffafd0,#cbb8ff);color:#30213f;box-shadow:0 8px 25px #ed9dc844}.quiet{background:#ffffff12;border:1px solid #ffffff26;color:#f9eafa}
-#game{display:none}.hud{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px;color:#e6d9f0;font-size:12px;font-weight:800}.pill{padding:8px 12px;border-radius:30px;background:#ffffff10;border:1px solid #ffffff20}.pill b{color:var(--gold)}
-.scene{border-radius:22px;background:linear-gradient(180deg,#39305d,#2b2447);border:1px solid #ffffff20;padding:20px 16px;text-align:center;position:relative;overflow:hidden}
-.stars{font-size:17px;letter-spacing:13px;color:#fce5b6;opacity:.8}.customer{font-size:62px;margin:7px 0 0;filter:drop-shadow(0 8px 12px #100b20)}.customer-name{font:700 23px 'Playfair Display';color:var(--pink);margin:4px 0}.order{font-size:13px;color:#e5dbee;line-height:1.6;margin:5px auto 0;max-width:440px}.order strong{color:var(--gold)}
-.ingredients-title{text-align:center;font-size:11px;letter-spacing:2px;color:#d8cce8;font-weight:800;margin:22px 0 12px;text-transform:uppercase}
-.ingredients{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.ingredient{background:#ffffff0c;border:1px solid #ffffff24;border-radius:17px;color:#fff5ff;padding:13px 7px;cursor:pointer;min-height:96px;font:700 12px 'DM Sans';transition:.18s}.ingredient span{display:block;font-size:29px;margin-bottom:6px}.ingredient.selected{background:#f9c3dc22;border:2px solid var(--pink);transform:translateY(-3px);box-shadow:0 7px 20px #f49fc433}.ingredient:disabled{opacity:.55;cursor:default}
-.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}.hint{min-height:22px;text-align:center;color:#d7c8e4;font-size:12px;margin:13px 0 0}
-#result{display:none;text-align:center;margin-top:16px;padding:19px;border-radius:20px;background:linear-gradient(135deg,#fff1f7,#f0eaff);color:#49334f;animation:appear .35s ease}#result h2{font:700 25px 'Playfair Display';margin:0 0 7px;color:#874f79}#result p{font-size:13px;line-height:1.65;margin:0 0 14px;color:#715a73}
-@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
-#finish{display:none;text-align:center;padding:30px 18px}#finish .trophy{font-size:66px}#finish h2{font:700 31px 'Playfair Display';color:var(--pink);margin:8px 0}#finish p{color:#ddd2e9;line-height:1.7;font-size:14px}
-footer{text-align:center;color:#9d91b2;font-size:11px;margin:16px 0 0}
-@media(max-width:430px){.ingredients{gap:7px}.ingredient{font-size:11px;padding:11px 4px}.scene{padding:16px 10px}.customer{font-size:55px}}
-</style></head>
-<body><main class="wrap">
-<header class="top"><div class="eyebrow">✦ a little game under the stars ✦</div><h1>Radha's <span>Moonlight</span> Café</h1><p class="subtitle">A tiny magical café where every mood gets its own special drink.</p></header>
-<section class="panel" id="intro"><div class="moon">🌙</div><div class="eyebrow" style="margin-top:12px">Tonight's café manager</div><h2 style="font:700 29px 'Playfair Display';margin:9px 0;color:#ffe5f1">That's you, Radha!</h2><p class="intro-copy">The moon has opened a secret café, and its customers are arriving with all kinds of moods. Pick the right two ingredients, mix their magical drink, and make the little café sparkle. ✨</p><button class="btn primary" id="start">Open the café ☕</button><p style="font-size:11px;color:#a99bbd;margin:16px 0 0">4 customers · 2 ingredients per drink · unlimited café-owner energy</p></section>
-<section class="panel" id="game">
-<div class="hud"><span class="pill">ORDER <b id="round">1 / 4</b></span><span class="pill">STARS <b id="score">0</b> ✦</span><span class="pill">CAFÉ VIBE <b id="vibe">✨</b></span></div>
-<div class="scene"><div class="stars">✦ · ✧ · ✦</div><div class="customer" id="emoji">🐻</div><div class="customer-name" id="customer">Bobo the Bear</div><p class="order" id="order">“Long day. I need something that feels like a warm hug.”</p></div>
-<div class="ingredients-title">Choose exactly two magical ingredients</div>
+*{box-sizing:border-box}body{margin:0;padding:20px 14px 40px;background:linear-gradient(145deg,#211631,#372447 55%,#201735);color:#fff7fb;font-family:Arial,sans-serif;min-height:100vh}.wrap{max-width:720px;margin:auto}.header{text-align:center;padding:14px 8px 22px}.eyebrow{color:#ffc0dc;letter-spacing:3px;font-size:11px;font-weight:bold;text-transform:uppercase}h1{font-family:Georgia,serif;font-size:clamp(34px,8vw,56px);margin:12px 0 8px}h1 span{color:#ffafd0}.sub{color:#dfd0e4;line-height:1.6;font-size:14px}.card{background:#ffffff12;border:1px solid #ffffff30;border-radius:24px;padding:20px;box-shadow:0 20px 55px #09051066}.intro{text-align:center;margin-bottom:15px;padding:16px;background:#ffffff0c;border-radius:18px}.intro strong{color:#ffd2e6}.stats{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:14px}.stat{background:#ffffff12;border:1px solid #ffffff25;border-radius:30px;padding:8px 12px;font-size:12px}.stat b{color:#ffe3a7}.scene{text-align:center;padding:18px 12px;border-radius:20px;background:linear-gradient(160deg,#514064,#342947);border:1px solid #ffffff20}.animal{font-size:64px;line-height:1.2}.name{font: bold 24px Georgia;color:#ffc0dc;margin:8px}.order{font-size:14px;line-height:1.6;color:#f1e7f1;max-width:450px;margin:0 auto}.label{text-align:center;font-size:11px;letter-spacing:2px;color:#e4cfe4;font-weight:bold;margin:20px 0 12px}.ingredients{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.ingredient{border:1px solid #ffffff35;background:#ffffff10;border-radius:15px;color:#fff;padding:13px 5px;min-height:88px;font-weight:bold;cursor:pointer}.ingredient span{display:block;font-size:28px;margin-bottom:6px}.ingredient.selected{border:2px solid #ffafd0;background:#ffafd026;transform:translateY(-2px)}.ingredient:disabled{opacity:.55}.hint{text-align:center;min-height:22px;color:#e8d9eb;font-size:12px;margin:14px 0 8px}.buttons{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.btn{border:0;border-radius:14px;padding:13px 19px;font-size:13px;font-weight:bold;cursor:pointer}.primary{background:linear-gradient(100deg,#ffafd0,#d0b5ff);color:#34213c}.secondary{background:#ffffff15;color:#fff;border:1px solid #ffffff35}.result{display:none;margin-top:17px;border-radius:18px;background:#fff1f7;color:#54374d;padding:18px;text-align:center}.result h2{font: bold 24px Georgia;margin:0 0 8px;color:#975479}.result p{font-size:14px;line-height:1.6}.finish{display:none;text-align:center;margin-top:18px;padding:22px;background:#fff1f7;color:#54374d;border-radius:18px}.finish h2{font: bold 28px Georgia;color:#975479}.foot{text-align:center;color:#b8a7c4;font-size:11px;margin-top:17px}@media(max-width:420px){.card{padding:14px}.ingredient{font-size:11px}.stats{justify-content:center}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="header"><div class="eyebrow">✦ a tiny game under the stars ✦</div><h1>Radha's <span>Moonlight</span> Café 🌙</h1><p class="sub">Welcome, café manager! Make magical drinks for four adorable customers.</p></header>
+<section class="card">
+<div class="intro">☕ <strong>Your mission:</strong> Read each customer's mood, choose the right two ingredients, then mix their special drink!</div>
+<div class="stats"><div class="stat">ORDER <b id="round">1 / 4</b></div><div class="stat">STARS <b id="score">0</b> ✦</div><div class="stat">CAFÉ MOOD <b id="mood">✨</b></div></div>
+<div class="scene"><div class="animal" id="animal">🐻</div><div class="name" id="customer">Bobo the Bear</div><p class="order" id="order">“Long day. I need something that feels like a warm hug.”</p></div>
+<div class="label">CHOOSE TWO MAGICAL INGREDIENTS</div>
 <div class="ingredients">
-<button class="ingredient" data-id="honey"><span>🍯</span>Honey</button><button class="ingredient" data-id="stardust"><span>✨</span>Stardust</button><button class="ingredient" data-id="mint"><span>🌿</span>Mint</button><button class="ingredient" data-id="berry"><span>🫐</span>Moonberry</button><button class="ingredient" data-id="cocoa"><span>🍫</span>Cocoa</button><button class="ingredient" data-id="pearl"><span>🫧</span>Cloud Pearl</button>
-</div><p class="hint" id="hint">Pick two ingredients to prepare the drink.</p>
-<div class="actions"><button class="btn primary" id="serve">Mix & serve ✨</button><button class="btn quiet" id="clear">Clear picks</button></div>
-<div id="result"><h2 id="resultTitle">Perfect blend!</h2><p id="resultText"></p><button class="btn primary" id="next">Next customer →</button></div>
-</section>
-<section class="panel" id="finish"><div class="trophy">🏆🌙</div><div class="eyebrow">the café is glowing</div><h2>Starlight Superstar!</h2><p id="finalText"></p><p>May your real-life days have soft moments, lovely surprises and your favourite snacks. 🌷</p><button class="btn primary" id="again">Play another shift ↻</button></section>
-<footer>Made of moonlight, tiny pixels & friendly mischief. ✨</footer></main>
+<button class="ingredient" data-id="honey"><span>🍯</span>Honey</button>
+<button class="ingredient" data-id="star"><span>✨</span>Stardust</button>
+<button class="ingredient" data-id="mint"><span>🌿</span>Mint</button>
+<button class="ingredient" data-id="berry"><span>🫐</span>Moonberry</button>
+<button class="ingredient" data-id="cocoa"><span>🍫</span>Cocoa</button>
+<button class="ingredient" data-id="pearl"><span>🫧</span>Cloud Pearl</button>
+</div>
+<p class="hint" id="hint">Tap any two ingredients to get started.</p>
+<div class="buttons"><button class="btn primary" id="mix">Mix & Serve ✨</button><button class="btn secondary" id="clear">Clear picks</button></div>
+<div class="result" id="result"><h2 id="resultTitle">Lovely blend!</h2><p id="resultText"></p><button class="btn primary" id="next">Next customer →</button></div>
+<div class="finish" id="finish"><div style="font-size:55px">🏆🌙</div><h2>Moonlight Café Star!</h2><p id="finalText"></p><button class="btn primary" id="again">Play again ↻</button></div>
+</section><footer class="foot">Made with a little moonlight and a lot of friendship. 🌷</footer>
+</main>
 <script>
-const recipes=[
-{emoji:'🐻',name:'Bobo the Bear',quote:'“Long day. I need something that feels like a warm hug.”',pair:['honey','cocoa'],good:'A Hug in a Mug',bad:'Bobo still thinks about his blanket…',perfect:'Bobo says this tastes like the coziest blanket ever. He is now emotionally attached to your café. 🧸'},
-{emoji:'🐰',name:'Lulu the Bunny',quote:'“I have too much energy. Give me something fresh and sparkly!”',pair:['mint','stardust'],good:'Minty Moon Fizz',bad:'Lulu is still hopping in circles!',perfect:'Lulu did three happy hops. The café plants are applauding. 🌿'},
-{emoji:'🦊',name:'Miso the Fox',quote:'“A little mysterious, a little fancy. Surprise me!”',pair:['berry','pearl'],good:'Galaxy Blush Cooler',bad:'Miso wanted a little more magic in that glass.',perfect:'Miso took one sip and whispered, “Iconic.” Very high praise from a fox. 🦊'},
-{emoji:'🐱',name:'Mochi the Cat',quote:'“No boring drinks. I want something sweet and extra.”',pair:['honey','stardust'],good:'Golden Star Cloud',bad:'Mochi is judging the menu silently. Very silently.',perfect:'Mochi approved. That is basically a five-star review from a cat. ⭐'}
+(function(){
+var orders=[
+{emoji:"🐻",name:"Bobo the Bear",quote:"“Long day. I need something that feels like a warm hug.”",pair:["honey","cocoa"],drink:"A Hug in a Mug",win:"Bobo says it tastes like the coziest blanket. He is officially a regular! 🧸",miss:"Bobo still dreams about his blanket, but thanks you for trying. 💗"},
+{emoji:"🐰",name:"Lulu the Bunny",quote:"“I have too much energy! Give me something fresh and sparkly.”",pair:["mint","star"],drink:"Minty Moon Fizz",win:"Lulu did three happy hops. Even the café plants are applauding! 🌿",miss:"Lulu is still hopping around. Maybe next time add a little freshness!"},
+{emoji:"🦊",name:"Miso the Fox",quote:"“A little mysterious, a little fancy. Surprise me!”",pair:["berry","pearl"],drink:"Galaxy Blush Cooler",win:"Miso whispered, “Iconic.” That is a five-star review from a fox. 🦊",miss:"Miso wanted a little more magic in the glass. Still, very fancy!"},
+{emoji:"🐱",name:"Mochi the Cat",quote:"“No boring drinks. I want something sweet and extra!”",pair:["honey","star"],drink:"Golden Star Cloud",win:"Mochi approved! That is basically a five-star review from a cat. ⭐",miss:"Mochi is silently judging the menu. Cats are tough customers!"}
 ];
-let index=0,score=0,picked=[],done=false;
-const $=id=>document.getElementById(id);
-function loadOrder(){const r=recipes[index];$('round').textContent=(index+1)+' / 4';$('score').textContent=score;$('emoji').textContent=r.emoji;$('customer').textContent=r.name;$('order').textContent=r.quote;$('hint').textContent='Pick two ingredients to prepare the drink.';$('result').style.display='none';picked=[];done=false;document.querySelectorAll('.ingredient').forEach(b=>{b.classList.remove('selected');b.disabled=false});$('serve').disabled=false;}
-function choose(id,button){if(done)return;const i=picked.indexOf(id);if(i>=0){picked.splice(i,1);button.classList.remove('selected');}else if(picked.length<2){picked.push(id);button.classList.add('selected');}$('hint').textContent=picked.length===2?'Ready to mix! ✨':'Picked '+picked.length+' of 2 ingredients';}
-document.querySelectorAll('.ingredient').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.id,b)));
-$('start').addEventListener('click',()=>{$('intro').style.display='none';$('game').style.display='block';loadOrder();});
-$('clear').addEventListener('click',()=>{if(done)return;picked=[];document.querySelectorAll('.ingredient').forEach(b=>b.classList.remove('selected'));$('hint').textContent='Picks cleared. Try a different recipe!';});
-$('serve').addEventListener('click',()=>{if(done)return;if(picked.length!==2){$('hint').textContent='Choose two ingredients first, café boss! 🌷';return;}done=true;const r=recipes[index],correct=r.pair.every(x=>picked.includes(x));if(correct){score+=10;$('vibe').textContent='🌟';$('resultTitle').textContent='✦ '+r.good+' ✦';$('resultText').textContent=r.perfect;}else{$('vibe').textContent='💫';$('resultTitle').textContent='A curious creation!';$('resultText').textContent=r.bad+' Your customer still thanks you for trying. Every café has experimental specials! 💗';}$('score').textContent=score;$('result').style.display='block';document.querySelectorAll('.ingredient').forEach(b=>b.disabled=true);$('serve').disabled=true;$('hint').textContent=correct?'Recipe discovered!':'Recipe mystery remains unsolved…';$('next').textContent=index===3?'See café results 🏆':'Next customer →';});
-$('next').addEventListener('click',()=>{index++;if(index>=recipes.length){$('game').style.display='none';$('finish').style.display='block';let praise=score===40?'Perfect recipes, perfect café!':score>=20?'Your café has officially become a neighbourhood favourite!':'Your café is brand new, and the customers already love the vibes!';$('finalText').textContent='You served all four customers and earned '+score+' out of 40 stars. '+praise+' You are the Moonlight Café’s one and only manager.';}else loadOrder();});
-$('again').addEventListener('click',()=>{index=0;score=0;$('finish').style.display='none';$('game').style.display='block';loadOrder();});
-</script></body></html>
+var index=0,score=0,picks=[],locked=false;
+function el(id){return document.getElementById(id)}
+function resetOrder(){
+var o=orders[index];picks=[];locked=false;
+el("round").textContent=(index+1)+" / 4";el("score").textContent=score;
+el("animal").textContent=o.emoji;el("customer").textContent=o.name;el("order").textContent=o.quote;
+el("hint").textContent="Tap any two ingredients to get started.";
+el("result").style.display="none";el("mix").disabled=false;
+Array.prototype.forEach.call(document.querySelectorAll(".ingredient"),function(b){b.disabled=false;b.classList.remove("selected")});
+}
+Array.prototype.forEach.call(document.querySelectorAll(".ingredient"),function(b){
+b.addEventListener("click",function(){
+if(locked)return;
+var id=b.getAttribute("data-id"),at=picks.indexOf(id);
+if(at>=0){picks.splice(at,1);b.classList.remove("selected")}
+else if(picks.length<2){picks.push(id);b.classList.add("selected")}
+el("hint").textContent=picks.length===2?"Your recipe is ready. Mix it! ✨":"Selected "+picks.length+" of 2 ingredients.";
+});
+});
+el("clear").addEventListener("click",function(){if(locked)return;picks=[];Array.prototype.forEach.call(document.querySelectorAll(".ingredient"),function(b){b.classList.remove("selected")});el("hint").textContent="All clear. Pick two ingredients."});
+el("mix").addEventListener("click",function(){
+if(locked)return;
+if(picks.length!==2){el("hint").textContent="Choose exactly two ingredients first!";return}
+locked=true;var o=orders[index],correct=o.pair.every(function(x){return picks.indexOf(x)>=0});
+if(correct){score+=10;el("mood").textContent="🌟";el("resultTitle").textContent="✦ "+o.drink+" ✦";el("resultText").textContent=o.win}
+else{el("mood").textContent="💫";el("resultTitle").textContent="A surprise recipe!";el("resultText").textContent=o.miss}
+el("score").textContent=score;el("result").style.display="block";el("mix").disabled=true;
+Array.prototype.forEach.call(document.querySelectorAll(".ingredient"),function(b){b.disabled=true});
+el("next").textContent=index===3?"See my café score 🏆":"Next customer →";
+});
+el("next").addEventListener("click",function(){
+index++;
+if(index>=orders.length){el("result").style.display="none";el("finish").style.display="block";el("finalText").textContent="You served all four customers and earned "+score+" out of 40 stars. "+(score===40?"Perfect recipes! You are a café legend.":score>=20?"Your café is becoming the neighbourhood favourite!":"Your first shift is complete. The café already loves its new manager!")}
+else resetOrder();
+});
+el("again").addEventListener("click",function(){index=0;score=0;el("finish").style.display="none";resetOrder()});
+resetOrder();
+})();
+</script>
+</body></html>
