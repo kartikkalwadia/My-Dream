@@ -1,63 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#fff0f6">
-<title>A tiny mood reset for Radha 🌷</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17132d"><title>Radha's Moonlight Café 🌙</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
-:root{--pink:#f28bb8;--rose:#d85d91;--ink:#503747;--muted:#896f7e;--cream:#fffaf7;--lav:#eee8ff}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;padding:24px 15px 40px;font-family:'DM Sans',sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 8%,#ffe0ed 0,transparent 30%),radial-gradient(circle at 90% 90%,#e8e0ff 0,transparent 34%),#fff8f7;overflow-x:hidden}
-.wrap{width:min(760px,100%);margin:auto}
-.top{text-align:center;padding:12px 0 20px}.tag{display:inline-block;padding:8px 13px;border-radius:30px;background:#ffffffb8;border:1px solid #f3d7e4;color:#a64e77;font-size:11px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase}
-h1{font:800 clamp(38px,8vw,66px)/1.02 'Playfair Display',serif;letter-spacing:-1.8px;margin:18px 0 10px;color:#74465e}h1 span{color:var(--rose)}
-.sub{color:var(--muted);font-size:15px;line-height:1.7;max-width:500px;margin:0 auto}
-.card{background:#ffffffd9;border:1px solid #f2dce6;border-radius:28px;padding:clamp(20px,5vw,34px);box-shadow:0 18px 55px #9d6b8420;text-align:center;backdrop-filter:blur(10px)}
-.flower{font-size:52px;display:inline-block;animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-8px) rotate(7deg)}}
-.note{margin:18px auto 0;max-width:560px;text-align:left;background:linear-gradient(135deg,#fff5f8,#fbf7ff);border:1px solid #f4dce8;border-radius:20px;padding:20px;color:#674c5b;line-height:1.85;font-size:15px}
-.note p{margin:0 0 12px}.note p:last-child{margin:0}
-.btn{border:0;border-radius:16px;padding:14px 20px;font:800 14px 'DM Sans';cursor:pointer;transition:.2s;min-height:48px}.btn:hover{transform:translateY(-2px)}.primary{color:white;background:linear-gradient(110deg,#ef8eb8,#c69be9);box-shadow:0 9px 22px #d878a444}.soft{background:#fff;color:#86536d;border:1px solid #efd6e2}
-.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
-#reply{display:none;margin-top:18px;padding:18px;border-radius:18px;background:#fff2f7;color:#79516a;line-height:1.7;animation:pop .35s ease}
-@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-.mood{margin-top:20px;color:#967687;font-size:12px}.mood strong{color:#b45e84}
-.soundwave{display:flex;align-items:center;justify-content:center;gap:4px;height:28px;margin:12px 0}.soundwave i{width:4px;border-radius:5px;background:#e89abb;animation:wave .8s ease-in-out infinite alternate}.soundwave i:nth-child(1),.soundwave i:nth-child(7){height:8px}.soundwave i:nth-child(2),.soundwave i:nth-child(6){height:15px;animation-delay:.1s}.soundwave i:nth-child(3),.soundwave i:nth-child(5){height:21px;animation-delay:.2s}.soundwave i:nth-child(4){height:27px;animation-delay:.3s}@keyframes wave{to{transform:scaleY(.45);opacity:.6}}
-footer{text-align:center;color:#b49baa;font-size:11px;margin-top:18px}
-.petal{position:fixed;top:-25px;pointer-events:none;opacity:.6;animation:fall linear infinite;font-size:18px}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-@media(max-width:480px){body{padding:15px 12px 30px}.card{padding:21px 16px}.note{padding:16px;font-size:14px}}
-</style>
-</head>
-<body>
-<div class="petal" style="left:8%;animation-duration:13s">🌸</div><div class="petal" style="left:27%;animation-duration:17s;animation-delay:3s">♡</div><div class="petal" style="left:76%;animation-duration:15s;animation-delay:1s">🌷</div><div class="petal" style="left:92%;animation-duration:19s;animation-delay:5s">✿</div>
-<main class="wrap">
-<header class="top"><div class="tag">a little note, no pressure 🌷</div><h1>Hey, <span>Radha.</span></h1><p class="sub">A tiny corner of the internet made to bring a little softness to your day.</p></header>
-<section class="card">
-<div class="flower">🌸</div>
-<div class="soundwave" aria-label="voice note vibes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<div class="tag">official voice-note replay department</div>
-<h2 style="font:700 25px 'Playfair Display';margin:17px 0 4px;color:#81536b">The legendary “NO NO NO NO” 😭</h2>
-<p style="color:#987e8d;font-size:13px;margin:0">That voice note had more speed than my brain could process.</p>
-<div class="note">
-<p>Okay Radha, jokes apart… I'm sorry if anything I said or did upset you. I didn't mean to make you uncomfortable.</p>
-<p>I heard your voice notes — the rapid-fire “NO NO NO” is officially unforgettable. 😭 But I'll take the hint and won't keep annoying you.</p>
-<p>Take your time, relax, and please take care of yourself. No need to reply right away. I just wanted to make you smile a little.</p>
-<p style="text-align:right;font-weight:800;color:#b65e86">— Kartik, your friend 🤍</p>
-</div>
-<div class="actions">
-<button class="btn primary" id="smile">A tiny smile? 🌷</button>
-<button class="btn soft" id="chai">Send virtual chai ☕</button>
-</div>
-<div id="reply" role="status"></div>
-<div class="mood">Current mission: <strong>less chaos, more peace.</strong></div>
+:root{--night:#17132d;--pink:#ffafd0;--lav:#cbb8ff;--gold:#ffe1a6;--cream:#fff7ef;--muted:#c9bfdc}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px 14px 36px;color:var(--cream);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 15% 0%,#49345f 0,transparent 36%),radial-gradient(ellipse at 90% 80%,#3e2a56 0,transparent 35%),var(--night)}
+.wrap{width:min(760px,100%);margin:auto}.top{text-align:center;padding:10px 0 20px}.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--pink);font-weight:800}
+h1{font:700 clamp(37px,8vw,60px)/1 'Playfair Display',serif;margin:12px 0 8px;letter-spacing:-1px}h1 span{color:var(--pink)}.subtitle{color:var(--muted);font-size:14px;line-height:1.6;margin:0 auto;max-width:500px}
+.panel{border:1px solid #ffffff20;background:linear-gradient(145deg,#2b2448ed,#211b39f2);border-radius:27px;padding:clamp(17px,4vw,28px);box-shadow:0 24px 70px #09071380}
+#intro{text-align:center;padding:30px 22px}.moon{font-size:68px;filter:drop-shadow(0 0 22px #ffb9dc88);animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-9px) rotate(5deg)}}
+.intro-copy{max-width:490px;margin:14px auto 22px;color:#e3d9ee;line-height:1.8;font-size:14px}
+.btn{border:0;border-radius:15px;padding:13px 19px;font:800 13px 'DM Sans';cursor:pointer;transition:.18s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.primary{background:linear-gradient(110deg,#ffafd0,#cbb8ff);color:#30213f;box-shadow:0 8px 25px #ed9dc844}.quiet{background:#ffffff12;border:1px solid #ffffff26;color:#f9eafa}
+#game{display:none}.hud{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px;color:#e6d9f0;font-size:12px;font-weight:800}.pill{padding:8px 12px;border-radius:30px;background:#ffffff10;border:1px solid #ffffff20}.pill b{color:var(--gold)}
+.scene{border-radius:22px;background:linear-gradient(180deg,#39305d,#2b2447);border:1px solid #ffffff20;padding:20px 16px;text-align:center;position:relative;overflow:hidden}
+.stars{font-size:17px;letter-spacing:13px;color:#fce5b6;opacity:.8}.customer{font-size:62px;margin:7px 0 0;filter:drop-shadow(0 8px 12px #100b20)}.customer-name{font:700 23px 'Playfair Display';color:var(--pink);margin:4px 0}.order{font-size:13px;color:#e5dbee;line-height:1.6;margin:5px auto 0;max-width:440px}.order strong{color:var(--gold)}
+.ingredients-title{text-align:center;font-size:11px;letter-spacing:2px;color:#d8cce8;font-weight:800;margin:22px 0 12px;text-transform:uppercase}
+.ingredients{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.ingredient{background:#ffffff0c;border:1px solid #ffffff24;border-radius:17px;color:#fff5ff;padding:13px 7px;cursor:pointer;min-height:96px;font:700 12px 'DM Sans';transition:.18s}.ingredient span{display:block;font-size:29px;margin-bottom:6px}.ingredient.selected{background:#f9c3dc22;border:2px solid var(--pink);transform:translateY(-3px);box-shadow:0 7px 20px #f49fc433}.ingredient:disabled{opacity:.55;cursor:default}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}.hint{min-height:22px;text-align:center;color:#d7c8e4;font-size:12px;margin:13px 0 0}
+#result{display:none;text-align:center;margin-top:16px;padding:19px;border-radius:20px;background:linear-gradient(135deg,#fff1f7,#f0eaff);color:#49334f;animation:appear .35s ease}#result h2{font:700 25px 'Playfair Display';margin:0 0 7px;color:#874f79}#result p{font-size:13px;line-height:1.65;margin:0 0 14px;color:#715a73}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+#finish{display:none;text-align:center;padding:30px 18px}#finish .trophy{font-size:66px}#finish h2{font:700 31px 'Playfair Display';color:var(--pink);margin:8px 0}#finish p{color:#ddd2e9;line-height:1.7;font-size:14px}
+footer{text-align:center;color:#9d91b2;font-size:11px;margin:16px 0 0}
+@media(max-width:430px){.ingredients{gap:7px}.ingredient{font-size:11px;padding:11px 4px}.scene{padding:16px 10px}.customer{font-size:55px}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="eyebrow">✦ a little game under the stars ✦</div><h1>Radha's <span>Moonlight</span> Café</h1><p class="subtitle">A tiny magical café where every mood gets its own special drink.</p></header>
+<section class="panel" id="intro"><div class="moon">🌙</div><div class="eyebrow" style="margin-top:12px">Tonight's café manager</div><h2 style="font:700 29px 'Playfair Display';margin:9px 0;color:#ffe5f1">That's you, Radha!</h2><p class="intro-copy">The moon has opened a secret café, and its customers are arriving with all kinds of moods. Pick the right two ingredients, mix their magical drink, and make the little café sparkle. ✨</p><button class="btn primary" id="start">Open the café ☕</button><p style="font-size:11px;color:#a99bbd;margin:16px 0 0">4 customers · 2 ingredients per drink · unlimited café-owner energy</p></section>
+<section class="panel" id="game">
+<div class="hud"><span class="pill">ORDER <b id="round">1 / 4</b></span><span class="pill">STARS <b id="score">0</b> ✦</span><span class="pill">CAFÉ VIBE <b id="vibe">✨</b></span></div>
+<div class="scene"><div class="stars">✦ · ✧ · ✦</div><div class="customer" id="emoji">🐻</div><div class="customer-name" id="customer">Bobo the Bear</div><p class="order" id="order">“Long day. I need something that feels like a warm hug.”</p></div>
+<div class="ingredients-title">Choose exactly two magical ingredients</div>
+<div class="ingredients">
+<button class="ingredient" data-id="honey"><span>🍯</span>Honey</button><button class="ingredient" data-id="stardust"><span>✨</span>Stardust</button><button class="ingredient" data-id="mint"><span>🌿</span>Mint</button><button class="ingredient" data-id="berry"><span>🫐</span>Moonberry</button><button class="ingredient" data-id="cocoa"><span>🍫</span>Cocoa</button><button class="ingredient" data-id="pearl"><span>🫧</span>Cloud Pearl</button>
+</div><p class="hint" id="hint">Pick two ingredients to prepare the drink.</p>
+<div class="actions"><button class="btn primary" id="serve">Mix & serve ✨</button><button class="btn quiet" id="clear">Clear picks</button></div>
+<div id="result"><h2 id="resultTitle">Perfect blend!</h2><p id="resultText"></p><button class="btn primary" id="next">Next customer →</button></div>
 </section>
-<footer>Made with care, friendship & a little bit of silly coding. ✨</footer>
-</main>
+<section class="panel" id="finish"><div class="trophy">🏆🌙</div><div class="eyebrow">the café is glowing</div><h2>Starlight Superstar!</h2><p id="finalText"></p><p>May your real-life days have soft moments, lovely surprises and your favourite snacks. 🌷</p><button class="btn primary" id="again">Play another shift ↻</button></section>
+<footer>Made of moonlight, tiny pixels & friendly mischief. ✨</footer></main>
 <script>
-const reply=document.getElementById('reply');
-document.getElementById('smile').addEventListener('click',()=>{reply.style.display='block';reply.textContent='No pressure to smile instantly. Just sending one tiny 🌷 your way. Hope your day gets a little lighter.';});
-document.getElementById('chai').addEventListener('click',()=>{reply.style.display='block';reply.textContent='☕ One virtual chai, extra comfort, zero lectures. Take it easy, Radha!';});
-</script>
-</body>
-</html>
+const recipes=[
+{emoji:'🐻',name:'Bobo the Bear',quote:'“Long day. I need something that feels like a warm hug.”',pair:['honey','cocoa'],good:'A Hug in a Mug',bad:'Bobo still thinks about his blanket…',perfect:'Bobo says this tastes like the coziest blanket ever. He is now emotionally attached to your café. 🧸'},
+{emoji:'🐰',name:'Lulu the Bunny',quote:'“I have too much energy. Give me something fresh and sparkly!”',pair:['mint','stardust'],good:'Minty Moon Fizz',bad:'Lulu is still hopping in circles!',perfect:'Lulu did three happy hops. The café plants are applauding. 🌿'},
+{emoji:'🦊',name:'Miso the Fox',quote:'“A little mysterious, a little fancy. Surprise me!”',pair:['berry','pearl'],good:'Galaxy Blush Cooler',bad:'Miso wanted a little more magic in that glass.',perfect:'Miso took one sip and whispered, “Iconic.” Very high praise from a fox. 🦊'},
+{emoji:'🐱',name:'Mochi the Cat',quote:'“No boring drinks. I want something sweet and extra.”',pair:['honey','stardust'],good:'Golden Star Cloud',bad:'Mochi is judging the menu silently. Very silently.',perfect:'Mochi approved. That is basically a five-star review from a cat. ⭐'}
+];
+let index=0,score=0,picked=[],done=false;
+const $=id=>document.getElementById(id);
+function loadOrder(){const r=recipes[index];$('round').textContent=(index+1)+' / 4';$('score').textContent=score;$('emoji').textContent=r.emoji;$('customer').textContent=r.name;$('order').textContent=r.quote;$('hint').textContent='Pick two ingredients to prepare the drink.';$('result').style.display='none';picked=[];done=false;document.querySelectorAll('.ingredient').forEach(b=>{b.classList.remove('selected');b.disabled=false});$('serve').disabled=false;}
+function choose(id,button){if(done)return;const i=picked.indexOf(id);if(i>=0){picked.splice(i,1);button.classList.remove('selected');}else if(picked.length<2){picked.push(id);button.classList.add('selected');}$('hint').textContent=picked.length===2?'Ready to mix! ✨':'Picked '+picked.length+' of 2 ingredients';}
+document.querySelectorAll('.ingredient').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.id,b)));
+$('start').addEventListener('click',()=>{$('intro').style.display='none';$('game').style.display='block';loadOrder();});
+$('clear').addEventListener('click',()=>{if(done)return;picked=[];document.querySelectorAll('.ingredient').forEach(b=>b.classList.remove('selected'));$('hint').textContent='Picks cleared. Try a different recipe!';});
+$('serve').addEventListener('click',()=>{if(done)return;if(picked.length!==2){$('hint').textContent='Choose two ingredients first, café boss! 🌷';return;}done=true;const r=recipes[index],correct=r.pair.every(x=>picked.includes(x));if(correct){score+=10;$('vibe').textContent='🌟';$('resultTitle').textContent='✦ '+r.good+' ✦';$('resultText').textContent=r.perfect;}else{$('vibe').textContent='💫';$('resultTitle').textContent='A curious creation!';$('resultText').textContent=r.bad+' Your customer still thanks you for trying. Every café has experimental specials! 💗';}$('score').textContent=score;$('result').style.display='block';document.querySelectorAll('.ingredient').forEach(b=>b.disabled=true);$('serve').disabled=true;$('hint').textContent=correct?'Recipe discovered!':'Recipe mystery remains unsolved…';$('next').textContent=index===3?'See café results 🏆':'Next customer →';});
+$('next').addEventListener('click',()=>{index++;if(index>=recipes.length){$('game').style.display='none';$('finish').style.display='block';let praise=score===40?'Perfect recipes, perfect café!':score>=20?'Your café has officially become a neighbourhood favourite!':'Your café is brand new, and the customers already love the vibes!';$('finalText').textContent='You served all four customers and earned '+score+' out of 40 stars. '+praise+' You are the Moonlight Café’s one and only manager.';}else loadOrder();});
+$('again').addEventListener('click',()=>{index=0;score=0;$('finish').style.display='none';$('game').style.display='block';loadOrder();});
+</script></body></html>
