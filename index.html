@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171126">
+<title>Radha vs Kartik — The Friendship Slap Game</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{--bg:#171126;--panel:#211936;--pink:#ff72b6;--lav:#b9a0ff;--text:#fff8ff;--muted:#c3b6d2}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--text);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 15% 10%,#493064 0,transparent 36%),radial-gradient(ellipse at 90% 85%,#51264f 0,transparent 35%),var(--bg);display:flex;justify-content:center;padding:28px 16px 44px}
+.wrap{width:min(760px,100%)}header{text-align:center;margin:10px 0 22px}.tag{display:inline-block;padding:7px 12px;border:1px solid #ffffff28;border-radius:99px;color:#f6c8e4;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800}h1{font:700 clamp(32px,7vw,54px)/1.05 'Space Grotesk',sans-serif;margin:14px 0 8px;letter-spacing:-2px}h1 span{color:var(--pink)}.sub{color:var(--muted);margin:0;font-size:14px}
+.panel{background:linear-gradient(145deg,#2b2040eF,#21172feF);border:1px solid #ffffff1c;border-radius:26px;padding:22px;box-shadow:0 22px 70px #08040e66}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}.score{font-weight:800;color:#ffe0f0}.score b{font:700 22px 'Space Grotesk';color:var(--pink)}.hint{font-size:12px;color:var(--muted)}
+.stage{position:relative;min-height:310px;border-radius:22px;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#61436f,#332544 65%,#281c37);border:1px solid #ffffff20;isolation:isolate}
+.stage:before,.stage:after{content:'✦';position:absolute;color:#ffffff55;font-size:24px}.stage:before{top:22px;left:24px}.stage:after{bottom:20px;right:26px}
+.person{position:relative;width:min(230px,62vw);height:230px;border-radius:50%;border:5px solid #ffffffd9;box-shadow:0 15px 45px #10091c99;background:linear-gradient(145deg,#ffe1f0,#b99ad5);display:grid;place-items:center;overflow:hidden;transition:transform .12s;z-index:2}
+.person img{width:100%;height:100%;object-fit:cover;display:none}.placeholder{font-size:82px;filter:drop-shadow(0 8px 5px #4b2c5266)}.upload-label{display:inline-flex;align-items:center;gap:8px;background:#ffffff12;border:1px dashed #ffffff70;padding:10px 14px;border-radius:12px;font-size:12px;color:#f5eafa;cursor:pointer;margin-top:15px}.upload-label:hover{background:#ffffff20}input[type=file]{display:none}
+.hand{position:absolute;font-size:76px;z-index:5;opacity:0;pointer-events:none;transform:translate(100px,60px) rotate(-35deg)}.hand.hit{animation:handHit .48s ease-out}.impact{position:absolute;z-index:6;font:800 30px 'Space Grotesk';color:#fff;text-shadow:0 3px 0 #d94d94,0 8px 22px #0008;opacity:0;pointer-events:none}.impact.pop{animation:pop .65s ease-out}
+@keyframes handHit{0%{opacity:0;transform:translate(110px,75px) rotate(-35deg) scale(.7)}45%{opacity:1;transform:translate(5px,-8px) rotate(8deg) scale(1.15)}100%{opacity:0;transform:translate(-35px,-28px) rotate(25deg) scale(.9)}}
+@keyframes pop{0%{opacity:0;transform:scale(.4) rotate(-12deg)}25%{opacity:1;transform:scale(1.25) rotate(8deg)}100%{opacity:0;transform:scale(1.1) translateY(-48px)}}
+.shake{animation:shake .42s ease}@keyframes shake{0%,100%{transform:translateX(0) rotate(0)}20%{transform:translateX(-17px) rotate(-8deg)}45%{transform:translateX(16px) rotate(8deg)}70%{transform:translateX(-9px) rotate(-4deg)}}
+.message{min-height:48px;text-align:center;padding:17px 8px 4px;font:600 17px 'Space Grotesk';color:#ffe0f1}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px}.btn{border:0;border-radius:14px;padding:13px 18px;font:800 14px 'DM Sans';cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.primary{background:linear-gradient(100deg,#ff70b4,#c18aff);color:#25142e;box-shadow:0 8px 24px #ff70b433}.secondary{background:#ffffff12;color:#fff;border:1px solid #ffffff25}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.note{display:none;margin-top:18px;padding:22px;border-radius:20px;background:linear-gradient(135deg,#fff0f7,#eee5ff);color:#392443;text-align:center;animation:fadeUp .7s ease}.note.show{display:block}@keyframes fadeUp{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}.note h2{font:700 25px 'Space Grotesk';margin:0 0 10px}.note p{line-height:1.7;margin:7px 0;font-size:14px}.note .sign{font-weight:800;color:#a13b78;margin-top:12px}
+footer{text-align:center;color:#9f91b0;font-size:11px;margin:18px 0 0}.small{font-size:11px;color:#b7a8c8;text-align:center;margin-top:10px}
+@media(max-width:480px){.panel{padding:14px}.stage{min-height:280px}.topline{justify-content:center}.message{font-size:15px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header><div class="tag">A totally unserious friendship game</div><h1>RADHA <span>VS</span> KARTIK</h1><p class="sub">One tap. One dramatic slap. Unlimited friendship 😂</p></header>
+<section class="panel">
+ <div class="topline"><div class="score">SLAP-O-METER: <b id="score">0</b></div><div class="hint">Goal: 5 dramatic slaps to unlock a surprise</div></div>
+ <div class="stage" id="stage">
+  <div class="person" id="person"><div class="placeholder" id="placeholder">😎</div><img id="photo" alt="Your uploaded photo"></div>
+  <div class="hand" id="hand">🖐️</div><div class="impact" id="impact">PAK! 💥</div>
+ </div>
+ <div style="text-align:center"><label class="upload-label" for="upload">📷 Upload Kartik's photo</label><input id="upload" type="file" accept="image/*"></div>
+ <div class="message" id="message" aria-live="polite">Radha, ready? Kartik thinks he is safe. 😏</div>
+ <div class="actions"><button class="btn primary" id="slap">🖐️ SLAP KARTIK!</button><button class="btn secondary" id="reset">↻ Reset game</button></div>
+ <div class="small">Tip: You can tap the photo too. This is only a silly virtual game. 💗</div>
+</section>
+<section class="note" id="note"><h2>Okay, jokes aside… 💗</h2><p>Radha, sorry agar kabhi meri kisi baat se bura laga ho. I'm saying this as a friend — apna dhyaan rakhna, and I hope your period pain gets better soon. Take rest and don't stress too much.</p><p>Ab jaldi theek ho jao… phir milkar Vaamteng khelenge! 😄</p><p class="sign">— Your friend, Kartik</p></section>
+<footer>Made with friendship, chaos & zero real slaps. ✨</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let count=0,unlocked=false;
+const lines=[
+"Arre! Itna zor se? Main toh innocent tha! 😭",
+"Kartik.exe has stopped responding. 💻",
+"Breaking news: Ego successfully rebooted. 📰",
+"Bas bas! Face ka software update ho gaya. 😂",
+"Radha wins. Kartik needs chai and recovery. ☕",
+"Ye thappad nahi, friendship ka notification tha! 🔔",
+"Camera ne sab record kar liya. 📸",
+"Respectfully… ek aur? Main ready nahi hoon! 🫠"
+];
+function slap(){
+ if(unlocked)return;
+ count++;$('score').textContent=count;
+ const person=$('person'),hand=$('hand'),impact=$('impact');
+ person.classList.remove('shake');void person.offsetWidth;person.classList.add('shake');
+ hand.classList.remove('hit');void hand.offsetWidth;hand.classList.add('hit');
+ impact.textContent=['PAK! 💥','THAP! 🖐️','OYE HOYE! 💫','BONK! 🤕'][Math.floor(Math.random()*4)];
+ impact.classList.remove('pop');void impact.offsetWidth;impact.classList.add('pop');
+ $('message').textContent=lines[Math.floor(Math.random()*lines.length)];
+ if(count>=5){unlocked=true;$('slap').disabled=true;$('message').textContent="Achievement unlocked: Radha is officially the boss. 🏆";setTimeout(()=>$('note').classList.add('show'),1600);}
+}
+$('slap').addEventListener('click',slap);$('person').addEventListener('click',slap);
+$('reset').addEventListener('click',()=>{count=0;unlocked=false;$('score').textContent='0';$('slap').disabled=false;$('note').classList.remove('show');$('message').textContent='Radha, ready? Kartik thinks he is safe. 😏';$('person').classList.remove('shake')});
+$('upload').addEventListener('change',e=>{const file=e.target.files&&e.target.files[0];if(!file)return;if(!file.type.startsWith('image/')){alert('Please choose an image file.');return}const reader=new FileReader();reader.onload=()=>{$('photo').src=reader.result;$('photo').style.display='block';$('placeholder').style.display='none'};reader.readAsDataURL(file)});
+</script>
+</body>
+</html>
